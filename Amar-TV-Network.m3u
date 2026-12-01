@@ -11,3 +11,5 @@ https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/shahriarhasan55226644/8k9k6k2k4k.m3u/refs/heads/main/Glossy%20Amar%20TV%20Network%20Emblem.png" group-title="Sports",Red Bull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/shahriarhasan55226644/8k9k6k2k4k.m3u/refs/heads/main/Glossy%20Amar%20TV%20Network%20Emblem.png" group-title="Sports",Red Bull TV
+http://103.89.248.22:8082/1LIVE/index.fmp4.m3u8?token=f35b21b40687745c80ef27ca0e036bbc24d12d4b-1f588f06de7eae6786a7d5562c41ac7a-1796154705-1796143905
